@@ -7,3 +7,18 @@ This application monitors all network configurations and connections in a networ
 - Tailwindcss
 - Java 17
 - Maven 
+
+
+## Project Structure
+
+```
+AllWatch/
+    ├─ Backend/
+    │
+    ├─ Frontend/
+    │ ├─ public/ # this is were images and assests go
+    │ ├─ src/ # all source files for the react application
+    │ └─ ... # All other important files like package json and vite configuration files
+    │
+    └─ Readme
+```
