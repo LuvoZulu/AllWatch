@@ -8,6 +8,7 @@ public class AllWatchApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(AllWatchApplication.class, args);
+        System.out.println("AllWatchApplication started");
     }
 
 }
