@@ -1,19 +1,21 @@
 package com.allwatch.controller;
 
+
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-@RestController
-@RequestMapping("/")
+@RestController()
+@RequestMapping("/proto")
 public class AllWatchController {
 
-    public AllWatchController() {
-        System.out.println("Hello from the AllWatchController");
+    AllWatchController() {
+        System.out.println("AllWatchController started");
     }
 
-    @GetMapping("/devices")
-    public Integer getNumDevices(){
+    @GetMapping("/connections/num")
+    public Integer getConnections(){
         return 0;
     }
+
 }
